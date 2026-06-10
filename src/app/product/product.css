@@ -1,0 +1,14 @@
+.card{
+transition:0.3s;
+border:none;
+box-shadow:0 0 15px rgba(0,0,0,0.15);
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card img{
+height:250px;
+object-fit:cover;
+}
